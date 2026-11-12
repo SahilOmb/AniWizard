@@ -1,4 +1,9 @@
-# AniWizard
+<div align="center">
+  <h1>AniWizard</h1>
+  <img src="https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FSahilOmb%2FAniWizard&label=Repo+Views&icon=tv-fill&color=%23198754&message=&style=for-the-badge&tz=Asia%2FKolkata" alt="Repo Views">
+</div>
+<br>
+<br>
 
 🍿 AniWizard is a full-stack web application for movie and anime enthusiasts to discover, rate, review, and track their favorite media. Built with Java Spring Boot, React, and MongoDB, it leverages external APIs to sync real-time entertainment metadata. 🎬 ✨
 
