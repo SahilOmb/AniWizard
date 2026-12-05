@@ -21,6 +21,16 @@
 • Database: MongoDB, Spring Data MongoDB (High-performance NoSQL document storage)
 • APIs: External Media Integrations (Real-time cast data, poster art, and schedules)
 
+## 🖥️ Application Preview
+
+<p align="center">
+  <img width="100%" alt="Movie Review App Main Dashboard" src="https://github.com/user-attachments/assets/26c83dd8-7a97-4b5f-b2a8-fcb124a5ff76" />
+</p>
+
+> *Interactive carousel showcasing movie backdrops, genre tags, trailers, and user reviews powered by Spring Boot & MongoDB.*
+
+---
+
 # 📂 Project Structure
 
 ```text
